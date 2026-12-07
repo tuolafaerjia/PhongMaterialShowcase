@@ -1,0 +1,23 @@
+# 构建产物
+bin/
+build/
+out/
+CMakeCache.txt
+CMakeFiles/
+
+# Visual Studio
+.vs/
+*.user
+*.sln
+*.vcxproj*
+*.pdb
+*.ilk
+*.exp
+*.ipch
+
+# ImGui 布局缓存
+imgui.ini
+
+# 系统文件
+Thumbs.db
+desktop.ini
